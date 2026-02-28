@@ -1,0 +1,41 @@
+# ── Git / version control ─────────────────────
+.git
+.gitignore
+
+# ── Python caches ─────────────────────────────
+__pycache__
+*.pyc
+*.pyo
+*.egg-info
+dist
+build
+
+# ── Virtual environments ─────────────────────
+venv
+.venv
+env
+
+# ── IDE / Editor ──────────────────────────────
+.vscode
+.idea
+*.swp
+*.swo
+*~
+
+# ── Test / CI artifacts ──────────────────────
+.pytest_cache
+.coverage
+htmlcov
+.tox
+
+# ── Environment files ────────────────────────
+.env
+
+# ── Docker (avoid recursion) ─────────────────
+docker-compose.yml
+docker-compose.*.yml
+
+# ── Misc ─────────────────────────────────────
+*.md
+LICENSE
+.gemini

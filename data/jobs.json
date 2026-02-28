@@ -1,0 +1,618 @@
+[
+  {
+    "id": 1,
+    "title": "Senior Machine Learning Engineer",
+    "description": "Design and deploy production ML models for recommendation systems. Work with large-scale data pipelines and collaborate with cross-functional teams to deliver AI-powered features.",
+    "skills": [
+      "Python",
+      "TensorFlow",
+      "PyTorch",
+      "MLOps",
+      "Docker",
+      "SQL"
+    ],
+    "location": "Bangalore, India"
+  },
+  {
+    "id": 2,
+    "title": "Data Engineer",
+    "description": "Build and maintain scalable ETL pipelines using Apache Spark and Kafka. Ensure data quality and availability for analytics and machine learning workloads.",
+    "skills": [
+      "Python",
+      "Apache Spark",
+      "Kafka",
+      "SQL",
+      "Airflow",
+      "AWS"
+    ],
+    "location": "Hyderabad, India"
+  },
+  {
+    "id": 3,
+    "title": "Backend Developer",
+    "description": "Develop RESTful APIs and microservices using FastAPI and PostgreSQL. Implement authentication, caching, and message queue integrations.",
+    "skills": [
+      "Python",
+      "FastAPI",
+      "PostgreSQL",
+      "Redis",
+      "Docker",
+      "Git"
+    ],
+    "location": "Mumbai, India"
+  },
+  {
+    "id": 4,
+    "title": "NLP Research Scientist",
+    "description": "Conduct research in natural language processing, focusing on transformer architectures, semantic search, and knowledge graph integration.",
+    "skills": [
+      "Python",
+      "NLP",
+      "Transformers",
+      "BERT",
+      "Neo4j",
+      "Research"
+    ],
+    "location": "Pune, India"
+  },
+  {
+    "id": 5,
+    "title": "Full Stack Developer",
+    "description": "Build responsive web applications using React and Node.js with a Python backend. Manage CI/CD pipelines and cloud deployments.",
+    "skills": [
+      "JavaScript",
+      "React",
+      "Node.js",
+      "Python",
+      "AWS",
+      "Docker"
+    ],
+    "location": "Chennai, India"
+  },
+  {
+    "id": 6,
+    "title": "Data Scientist",
+    "description": "Analyze business data to derive actionable insights. Build predictive models using scikit-learn and XGBoost. Create dashboards for stakeholder reporting.",
+    "skills": [
+      "Python",
+      "Scikit-learn",
+      "XGBoost",
+      "Pandas",
+      "SQL",
+      "Tableau"
+    ],
+    "location": "Bangalore, India"
+  },
+  {
+    "id": 7,
+    "title": "DevOps Engineer",
+    "description": "Automate infrastructure provisioning and deployment using Terraform and Kubernetes. Manage CI/CD pipelines and monitor system reliability.",
+    "skills": [
+      "Docker",
+      "Kubernetes",
+      "Terraform",
+      "AWS",
+      "Jenkins",
+      "Linux"
+    ],
+    "location": "Noida, India"
+  },
+  {
+    "id": 8,
+    "title": "Knowledge Graph Engineer",
+    "description": "Design and implement knowledge graph solutions using Neo4j. Build graph-based query systems and integrate with search engines.",
+    "skills": [
+      "Neo4j",
+      "Cypher",
+      "Python",
+      "RDF",
+      "SPARQL",
+      "Graph Databases"
+    ],
+    "location": "Bangalore, India"
+  },
+  {
+    "id": 9,
+    "title": "Computer Vision Engineer",
+    "description": "Develop image recognition and object detection systems using deep learning frameworks. Deploy models to edge devices and cloud platforms.",
+    "skills": [
+      "Python",
+      "OpenCV",
+      "PyTorch",
+      "TensorFlow",
+      "CUDA",
+      "Docker"
+    ],
+    "location": "Hyderabad, India"
+  },
+  {
+    "id": 10,
+    "title": "Cloud Architect",
+    "description": "Design scalable cloud-native architectures on AWS. Implement security best practices, cost optimization strategies, and disaster recovery plans.",
+    "skills": [
+      "AWS",
+      "Azure",
+      "Terraform",
+      "Kubernetes",
+      "Networking",
+      "Security"
+    ],
+    "location": "Gurgaon, India"
+  },
+  {
+    "id": 11,
+    "title": "MLOps Engineer",
+    "description": "Build and maintain ML infrastructure including model registries, feature stores, and automated training pipelines. Ensure reproducibility and monitoring.",
+    "skills": [
+      "Python",
+      "MLflow",
+      "Docker",
+      "Kubernetes",
+      "Airflow",
+      "AWS"
+    ],
+    "location": "Bangalore, India"
+  },
+  {
+    "id": 12,
+    "title": "Big Data Analyst",
+    "description": "Process and analyze large datasets using PySpark and Hadoop. Create data models and generate reports for business intelligence.",
+    "skills": [
+      "PySpark",
+      "Hadoop",
+      "SQL",
+      "Hive",
+      "Python",
+      "Tableau"
+    ],
+    "location": "Pune, India"
+  },
+  {
+    "id": 13,
+    "title": "AI Product Manager",
+    "description": "Define product roadmaps for AI-powered features. Collaborate with engineering and data science teams to deliver intelligent user experiences.",
+    "skills": [
+      "Product Management",
+      "Machine Learning",
+      "Agile",
+      "SQL",
+      "Python",
+      "Analytics"
+    ],
+    "location": "Mumbai, India"
+  },
+  {
+    "id": 14,
+    "title": "Blockchain Developer",
+    "description": "Develop smart contracts and decentralized applications. Implement consensus mechanisms and integrate with existing enterprise systems.",
+    "skills": [
+      "Solidity",
+      "Ethereum",
+      "JavaScript",
+      "Node.js",
+      "Python",
+      "Cryptography"
+    ],
+    "location": "Bangalore, India"
+  },
+  {
+    "id": 15,
+    "title": "Database Administrator",
+    "description": "Manage PostgreSQL and MongoDB clusters. Optimize query performance, implement backup strategies, and ensure high availability.",
+    "skills": [
+      "PostgreSQL",
+      "MongoDB",
+      "SQL",
+      "Linux",
+      "Python",
+      "Shell Scripting"
+    ],
+    "location": "Chennai, India"
+  },
+  {
+    "id": 16,
+    "title": "Cybersecurity Analyst",
+    "description": "Monitor and respond to security threats. Conduct vulnerability assessments, implement security protocols, and manage SIEM systems.",
+    "skills": [
+      "Security",
+      "SIEM",
+      "Python",
+      "Networking",
+      "Linux",
+      "Penetration Testing"
+    ],
+    "location": "Noida, India"
+  },
+  {
+    "id": 17,
+    "title": "Frontend Developer",
+    "description": "Create pixel-perfect, accessible user interfaces using React and TypeScript. Implement state management, API integration, and responsive design.",
+    "skills": [
+      "JavaScript",
+      "TypeScript",
+      "React",
+      "CSS",
+      "HTML",
+      "Git"
+    ],
+    "location": "Pune, India"
+  },
+  {
+    "id": 18,
+    "title": "Recommendation Systems Engineer",
+    "description": "Build collaborative and content-based filtering systems. Use graph neural networks and embedding techniques for personalized recommendations.",
+    "skills": [
+      "Python",
+      "PyTorch",
+      "Neo4j",
+      "SQL",
+      "Spark",
+      "Deep Learning"
+    ],
+    "location": "Bangalore, India"
+  },
+  {
+    "id": 19,
+    "title": "ETL Developer",
+    "description": "Design and implement ETL workflows using Apache Airflow and Python. Ensure data integrity across multiple source systems and data warehouses.",
+    "skills": [
+      "Python",
+      "Airflow",
+      "SQL",
+      "Spark",
+      "AWS",
+      "Data Warehousing"
+    ],
+    "location": "Hyderabad, India"
+  },
+  {
+    "id": 20,
+    "title": "Semantic Search Engineer",
+    "description": "Build semantic search pipelines using sentence transformers and vector databases. Integrate knowledge graphs for context-aware query expansion.",
+    "skills": [
+      "Python",
+      "Transformers",
+      "BERT",
+      "Elasticsearch",
+      "Neo4j",
+      "NLP"
+    ],
+    "location": "Bangalore, India"
+  },
+  {
+    "id": 21,
+    "title": "Test API Ingest",
+    "description": "A test job ingested via API",
+    "skills": [
+      "Python",
+      "FastAPI"
+    ],
+    "location": "Test City, India"
+  },
+  {
+    "id": 22,
+    "title": "Batch Job 1",
+    "description": "First batch job",
+    "skills": [
+      "Java"
+    ],
+    "location": "Delhi, India"
+  },
+  {
+    "id": 23,
+    "title": "Batch Job 2",
+    "description": "Second batch job",
+    "skills": [
+      "Go",
+      "Docker"
+    ],
+    "location": "Mumbai, India"
+  },
+  {
+    "id": 24,
+    "title": "Senior Data Engineer",
+    "description": "Design and implement large-scale data pipelines using Apache Spark and Kafka. Build real-time streaming architectures and maintain data warehouse solutions.",
+    "skills": [
+      "Python",
+      "Apache Spark",
+      "Kafka",
+      "SQL",
+      "AWS",
+      "Airflow"
+    ],
+    "location": "Bangalore, India"
+  },
+  {
+    "id": 25,
+    "title": "Machine Learning Platform Engineer",
+    "description": "Build ML infrastructure including feature stores, model serving, and training pipelines. Enable data scientists to deploy models at scale.",
+    "skills": [
+      "Python",
+      "Kubernetes",
+      "MLflow",
+      "Docker",
+      "TensorFlow",
+      "AWS"
+    ],
+    "location": "Hyderabad, India"
+  },
+  {
+    "id": 26,
+    "title": "Data Analytics Lead",
+    "description": "Lead analytics initiatives across the organization. Build dashboards, define KPIs, and mentor junior analysts on best practices.",
+    "skills": [
+      "Python",
+      "SQL",
+      "Tableau",
+      "Analytics",
+      "Pandas",
+      "Machine Learning"
+    ],
+    "location": "Mumbai, India"
+  },
+  {
+    "id": 27,
+    "title": "Test API Ingest",
+    "description": "A test job ingested via API",
+    "skills": [
+      "Python",
+      "FastAPI"
+    ],
+    "location": "Test City, India"
+  },
+  {
+    "id": 28,
+    "title": "Batch Job 1",
+    "description": "First batch job",
+    "skills": [
+      "Java"
+    ],
+    "location": "Delhi, India"
+  },
+  {
+    "id": 29,
+    "title": "Batch Job 2",
+    "description": "Second batch job",
+    "skills": [
+      "Go",
+      "Docker"
+    ],
+    "location": "Mumbai, India"
+  },
+  {
+    "id": 30,
+    "title": "Senior Data Engineer",
+    "description": "Design and implement large-scale data pipelines using Apache Spark and Kafka. Build real-time streaming architectures and maintain data warehouse solutions.",
+    "skills": [
+      "Python",
+      "Apache Spark",
+      "Kafka",
+      "SQL",
+      "AWS",
+      "Airflow"
+    ],
+    "location": "Bangalore, India"
+  },
+  {
+    "id": 31,
+    "title": "Machine Learning Platform Engineer",
+    "description": "Build ML infrastructure including feature stores, model serving, and training pipelines. Enable data scientists to deploy models at scale.",
+    "skills": [
+      "Python",
+      "Kubernetes",
+      "MLflow",
+      "Docker",
+      "TensorFlow",
+      "AWS"
+    ],
+    "location": "Hyderabad, India"
+  },
+  {
+    "id": 32,
+    "title": "Data Analytics Lead",
+    "description": "Lead analytics initiatives across the organization. Build dashboards, define KPIs, and mentor junior analysts on best practices.",
+    "skills": [
+      "Python",
+      "SQL",
+      "Tableau",
+      "Analytics",
+      "Pandas",
+      "Machine Learning"
+    ],
+    "location": "Mumbai, India"
+  },
+  {
+    "id": 33,
+    "title": "Senior Data Engineer",
+    "description": "Design and implement large-scale data pipelines using Apache Spark and Kafka. Build real-time streaming architectures and maintain data warehouse solutions.",
+    "skills": [
+      "Python",
+      "Apache Spark",
+      "Kafka",
+      "SQL",
+      "AWS",
+      "Airflow"
+    ],
+    "location": "Bangalore, India"
+  },
+  {
+    "id": 34,
+    "title": "Machine Learning Platform Engineer",
+    "description": "Build ML infrastructure including feature stores, model serving, and training pipelines. Enable data scientists to deploy models at scale.",
+    "skills": [
+      "Python",
+      "Kubernetes",
+      "MLflow",
+      "Docker",
+      "TensorFlow",
+      "AWS"
+    ],
+    "location": "Hyderabad, India"
+  },
+  {
+    "id": 35,
+    "title": "NLP Engineer",
+    "description": "Develop NLP solutions for text classification, entity recognition, and semantic search. Fine-tune transformer models for domain-specific tasks.",
+    "skills": [
+      "Python",
+      "NLP",
+      "Transformers",
+      "PyTorch",
+      "BERT",
+      "FastAPI"
+    ],
+    "location": "Pune, India"
+  },
+  {
+    "id": 36,
+    "title": "Data Analytics Lead",
+    "description": "Lead analytics initiatives across the organization. Build dashboards, define KPIs, and mentor junior analysts on best practices.",
+    "skills": [
+      "Python",
+      "SQL",
+      "Tableau",
+      "Analytics",
+      "Pandas",
+      "Machine Learning"
+    ],
+    "location": "Mumbai, India"
+  },
+  {
+    "id": 37,
+    "title": "Graph Database Specialist",
+    "description": "Design knowledge graph solutions using Neo4j for recommendation engines and semantic search. Optimize Cypher queries for performance.",
+    "skills": [
+      "Neo4j",
+      "Cypher",
+      "Python",
+      "Graph Databases",
+      "RDF",
+      "Elasticsearch"
+    ],
+    "location": "Bangalore, India"
+  },
+  {
+    "id": 38,
+    "title": "Senior Data Engineer",
+    "description": "Design and implement large-scale data pipelines using Apache Spark and Kafka. Build real-time streaming architectures and maintain data warehouse solutions.",
+    "skills": [
+      "Python",
+      "Apache Spark",
+      "Kafka",
+      "SQL",
+      "AWS",
+      "Airflow"
+    ],
+    "location": "Bangalore, India"
+  },
+  {
+    "id": 39,
+    "title": "Machine Learning Platform Engineer",
+    "description": "Build ML infrastructure including feature stores, model serving, and training pipelines. Enable data scientists to deploy models at scale.",
+    "skills": [
+      "Python",
+      "Kubernetes",
+      "MLflow",
+      "Docker",
+      "TensorFlow",
+      "AWS"
+    ],
+    "location": "Hyderabad, India"
+  },
+  {
+    "id": 40,
+    "title": "NLP Engineer",
+    "description": "Develop NLP solutions for text classification, entity recognition, and semantic search. Fine-tune transformer models for domain-specific tasks.",
+    "skills": [
+      "Python",
+      "NLP",
+      "Transformers",
+      "PyTorch",
+      "BERT",
+      "FastAPI"
+    ],
+    "location": "Pune, India"
+  },
+  {
+    "id": 41,
+    "title": "Data Analytics Lead",
+    "description": "Lead analytics initiatives across the organization. Build dashboards, define KPIs, and mentor junior analysts on best practices.",
+    "skills": [
+      "Python",
+      "SQL",
+      "Tableau",
+      "Analytics",
+      "Pandas",
+      "Machine Learning"
+    ],
+    "location": "Mumbai, India"
+  },
+  {
+    "id": 42,
+    "title": "Graph Database Specialist",
+    "description": "Design knowledge graph solutions using Neo4j for recommendation engines and semantic search. Optimize Cypher queries for performance.",
+    "skills": [
+      "Neo4j",
+      "Cypher",
+      "Python",
+      "Graph Databases",
+      "RDF",
+      "Elasticsearch"
+    ],
+    "location": "Bangalore, India"
+  },
+  {
+    "id": 43,
+    "title": "Space Data Scientist",
+    "description": "Analyzing satellite imagery using PyTorch and deep learning.",
+    "skills": [
+      "Python",
+      "PyTorch",
+      "Deep Learning",
+      "SQL"
+    ],
+    "location": "Houston, TX"
+  },
+  {
+    "id": 44,
+    "title": "Senior Data Engineer",
+    "description": "Design and implement large-scale data pipelines using Apache Spark and Kafka. Build real-time streaming architectures and maintain data warehouse solutions.",
+    "skills": [
+      "Python",
+      "Apache Spark",
+      "Kafka",
+      "SQL",
+      "AWS",
+      "Airflow"
+    ],
+    "location": "Bangalore, India"
+  },
+  {
+    "id": 45,
+    "title": "Machine Learning Platform Engineer",
+    "description": "Build ML infrastructure including feature stores, model serving, and training pipelines. Enable data scientists to deploy models at scale.",
+    "skills": [
+      "Python",
+      "Kubernetes",
+      "MLflow",
+      "Docker",
+      "TensorFlow",
+      "AWS"
+    ],
+    "location": "Hyderabad, India"
+  },
+  {
+    "id": 46,
+    "title": "NLP Engineer",
+    "description": "Develop NLP solutions for text classification, entity recognition, and semantic search. Fine-tune transformer models for domain-specific tasks.",
+    "skills": [
+      "Python",
+      "NLP",
+      "Transformers",
+      "PyTorch",
+      "BERT",
+      "FastAPI"
+    ],
+    "location": "Pune, India"
+  }
+]
